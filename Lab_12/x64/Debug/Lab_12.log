@@ -1,0 +1,11 @@
+﻿  Source.cpp
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\Lab_12\exception_example.h(15,43): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\Lab_12\exception_example.h(16,46): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\Lab_12\Source.cpp(30,33): warning C4101: 'e': unreferenced local variable
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\Lab_12\Source.cpp(38,34): warning C4101: 'e': unreferenced local variable
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\Lab_12\Source.cpp(58,27): warning C4101: 'e': unreferenced local variable
+  Lab_12.vcxproj -> C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №12\Lab_12\x64\Debug\Lab_12.exe
